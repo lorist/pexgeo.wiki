@@ -1,4 +1,5 @@
 # pexgeo Wiki
 
-## Inter-region IPSEC
+This wiki aims to help you deploy a multi-regional Pexip implementation powered by Pexip and AWS.
+
 
